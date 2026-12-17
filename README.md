@@ -8,6 +8,13 @@
 | `warmup/`, `server/` | Day 3: Terraform files for one bucket, and for one small server running ClaimDesk |
 | `days/` | The task for each day (what to build and how it is checked) |
 
+## Day 4: Kubernetes application lifecycle
+
+<p align="center">
+  <img src="days/day-04/docker.png" alt="ClaimDesk and PostgreSQL containers running in Docker" width="900">
+</p>
+<p align="center"><em>ClaimDesk and PostgreSQL running locally before Kubernetes deployment.</em></p>
+
 Every day has two Git tags: `day-NN-start` (where the day begins) and `day-NN-solution` (a working answer). The next day always starts from the previous day's solution, so nobody carries yesterday's gaps forward.
 
 ```bash
