@@ -25,6 +25,8 @@
 
 <p align="center"><em>Day 4 in order of work, from local Docker to the Kubernetes lifecycle.</em></p>
 
+Full write-up with commands and outputs: [days/day-04/notes.md](days/day-04/notes.md)
+
 Every day has two Git tags: `day-NN-start` (where the day begins) and `day-NN-solution` (a working answer). The next day always starts from the previous day's solution, so nobody carries yesterday's gaps forward.
 
 ```bash
