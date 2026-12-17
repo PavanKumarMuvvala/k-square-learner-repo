@@ -11,7 +11,7 @@
 ## Day 4: Kubernetes application lifecycle
 
 <p align="center">
-  <img src="days/day-04/docker.png" alt="ClaimDesk and PostgreSQL containers running in Docker" width="900">
+  <img src="https://raw.githubusercontent.com/PavanKumarMuvvala/k-square-learner-repo/main/days/day-04/docker.png" alt="ClaimDesk and PostgreSQL containers running in Docker" width="900">
 </p>
 <p align="center"><em>ClaimDesk and PostgreSQL running locally before Kubernetes deployment.</em></p>
 
