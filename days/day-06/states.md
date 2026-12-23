@@ -13,14 +13,16 @@ Fill in who or what triggers each move: **person**, **code** or **AI**.
 
 | From | To | When | Triggered by |
 |---|---|---|---|
-| Received | Documents incomplete | a required document is missing | |
-| Received | Ready for assessment | all required documents are there | |
-| Documents incomplete | Ready for assessment | the customer sends the missing document | |
-| Ready for assessment | Approved | amount up to Rs 1 lakh, handler agrees | |
-| Ready for assessment | Awaiting supervisor | amount above Rs 1 lakh | |
-| Awaiting supervisor | Approved | supervisor agrees | |
-| Awaiting supervisor | Ready for assessment | supervisor sends it back | |
-| Ready for assessment | Rejected | not covered by the policy | |
-| Approved | Paid | payment confirmed by Finance | |
+| Received | Documents incomplete | a required document is missing | code, AI |
+| Received | Ready for assessment | all required documents are there | code, AI |
+| Documents incomplete | Ready for assessment | the customer sends the missing document | code |
+| Ready for assessment | Approved | amount up to Rs 1 lakh, handler agrees | person |
+| Ready for assessment | Awaiting supervisor | amount above Rs 1 lakh | code |
+| Awaiting supervisor | Approved | supervisor agrees | person |
+| Awaiting supervisor | Ready for assessment | supervisor sends it back | person |
+| Ready for assessment | Rejected | not covered by the policy | person |
+| Approved | Paid | payment confirmed by Finance | code |
 
-**One move that must never happen:** write one move that should be impossible (for example, from Received straight to Paid), and say why.
+**Why these triggers:** whether a document is missing can be a plain checklist (code) or AI reading the customer's email and suggesting what is missing — but the suggestion is only that, a suggestion. Money and accountability (approve, reject, send back) always stay with a person. Plain facts (the document arrived, the amount is above Rs 1 lakh, Finance confirmed payment) are fixed rules in code.
+
+**One move that must never happen:** Received → Paid. A claim that just arrived has had no document check, no assessment and no approval — nobody has looked at it, so no one can have decided to pay it. This is why the flow lists allowed moves only: anything not on the list is refused.
